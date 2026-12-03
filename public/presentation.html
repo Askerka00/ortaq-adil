@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Adil · ORTAQ Право — Презентация</title>
+    <style>
+      @page {
+        size: 1280px 720px;
+        margin: 0;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+        background: #f5f7fa;
+        color: #0f172a;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .slide {
+        width: 1280px;
+        height: 720px;
+        padding: 56px 68px;
+        background: #ffffff;
+        position: relative;
+        page-break-after: always;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        overflow: hidden;
+      }
+      .slide-dark {
+        background: #0f172a;
+        color: #f8fafc;
+      }
+      .slide-soft {
+        background: #f5f7fa;
+      }
+      .topbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 14px;
+        font-weight: 600;
+        color: #64748b;
+      }
+      .slide-dark .topbar {
+        color: #94a3b8;
+      }
+      .pill {
+        display: inline-block;
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 700;
+        background: #eff6ff;
+        color: #1d4ed8;
+      }
+      .slide-dark .pill {
+        background: rgba(59, 130, 246, 0.2);
+        color: #93c5fd;
+      }
+      h1 {
+        font-size: 56px;
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        line-height: 1.08;
+      }
+      h2 {
+        font-size: 38px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        line-height: 1.15;
+        margin-bottom: 14px;
+      }
+      .lead {
+        font-size: 22px;
+        line-height: 1.45;
+        color: #475569;
+        max-width: 860px;
+      }
+      .slide-dark .lead {
+        color: #cbd5e1;
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+      }
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+      }
+      .grid-4 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+      .card {
+        background: #ffffff;
+        border: 1.5px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 24px 26px;
+      }
+      .card-tinted {
+        background: #f8fafc;
+        border: 1.5px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 24px 26px;
+      }
+      .card-blue {
+        background: #eff6ff;
+        border: 1.5px solid #bfdbfe;
+        border-radius: 16px;
+        padding: 24px 26px;
+      }
+      .card-title {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 8px;
+        color: #0f172a;
+      }
+      .card-text {
+        font-size: 16px;
+        line-height: 1.5;
+        color: #475569;
+      }
+      .num {
+        font-size: 36px;
+        font-weight: 800;
+        color: #1d4ed8;
+        margin-bottom: 6px;
+      }
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 13px;
+        color: #94a3b8;
+        border-top: 1px solid rgba(148, 163, 184, 0.25);
+        padding-top: 14px;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 14px;
+        background: #eef2f6;
+        padding: 4px 10px;
+        border-radius: 6px;
+        color: #1d4ed8;
+        font-weight: 600;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 16px;
+      }
+      th, td {
+        text-align: left;
+        padding: 14px 16px;
+        border-bottom: 1px solid #e2e8f0;
+      }
+      th {
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: #64748b;
+        background: #f8fafc;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- SLIDE 1: COVER -->
+    <section class="slide slide-dark">
+      <div class="topbar">
+        <span class="pill">ORTAQ 2026 · ЗАҢ МЕН ТӘРТІП</span>
+        <span>Направление: Правовая грамотность</span>
+      </div>
+
+      <div>
+        <div style="font-size: 18px; font-weight: 700; color: #60a5fa; margin-bottom: 16px;">
+          ADIL · ORTAQ ПРАВО
+        </div>
+        <h1 style="margin-bottom: 24px;">
+          Возврат денег и защита<br />прав студента за 60 секунд
+        </h1>
+        <p class="lead">
+          Веб-сервис, который переводит бытовую проблему студента на точный юридический язык РК, формирует досудебную претензию (RU/KZ) и готовит обращение в нужный госорган района Алматы через e-Otinish.
+        </p>
+      </div>
+
+      <div class="footer" style="border-color: rgba(255,255,255,0.12); color: #94a3b8;">
+        <span>Аубакиров Аскер Серикович · МИТУ, 2 курс «Программная инженерия»</span>
+        <span>Live MVP: ortaq-adil.vercel.app</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: PROBLEM -->
+    <section class="slide slide-soft">
+      <div class="topbar">
+        <span>01 · ПРОБЛЕМА</span>
+        <span>Реальные бытовые потери студентов Алматы</span>
+      </div>
+
+      <div>
+        <h2>Студентов массово обманывают на деньги,<br />потому что они не знают законов и не идут к юристу</h2>
+        <div class="grid-4" style="margin-top: 26px;">
+          <div class="card">
+            <div class="num">80–150 тыс. ₸</div>
+            <div class="card-title">Невозврат депозита за квартиру</div>
+            <div class="card-text">Арендодатели придумывают «потёртые обои» при выезде и удерживают залог, часто сдавая жильё без ИП и налогов.</div>
+          </div>
+          <div class="card">
+            <div class="num">45–120 тыс. ₸</div>
+            <div class="card-title">Кидок на подработке и стажировке</div>
+            <div class="card-text">Кофейни и ПВЗ берут студентов «на стажировку» без бумажного договора, а через 2 недели не платят за смены.</div>
+          </div>
+          <div class="card">
+            <div class="num">25–180 тыс. ₸</div>
+            <div class="card-title">«Обмена и возврата нет»</div>
+            <div class="card-text">Instagram-магазины и онлайн-курсы незаконно отказывают в возврате в 14-дневный срок и не выдают чек.</div>
+          </div>
+          <div class="card">
+            <div class="num">15–60 тыс. ₸</div>
+            <div class="card-title">Чёрные риелторы и псевдо-базы</div>
+            <div class="card-text">Информационные агентства берут предоплату за «базу хозяйских квартир» и выдают нерабочие номера.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>Adil · ORTAQ Право</span>
+        <span>Слайд 2 / 8</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: WHY NOT CHATGPT -->
+    <section class="slide">
+      <div class="topbar">
+        <span>02 · ПОЧЕМУ НУЖЕН СПЕЦИАЛИЗИРОВАННЫЙ СЕРВИС</span>
+        <span>Сравнение с юристом и обычным чат-ботом</span>
+      </div>
+
+      <div>
+        <h2>Юрист стоит 50 000 ₸, а ChatGPT путает законы РФ и РК</h2>
+        <div class="grid-3" style="margin-top: 28px;">
+          <div class="card-tinted">
+            <div class="card-title" style="color: #64748b;">Обычный юрист</div>
+            <div class="card-text" style="margin-top: 10px;">
+              • Консультация и претензия стоят 30–50 тыс. ₸ — невыгодно при споре на 40–90 тыс. ₸.<br /><br />
+              • Долго: запись, встреча, ожидание документа 2–3 дня.
+            </div>
+          </div>
+          <div class="card-tinted">
+            <div class="card-title" style="color: #64748b;">Обычный ChatGPT</div>
+            <div class="card-text" style="margin-top: 10px;">
+              • Часто ссылается на ГК РФ вместо законов РК.<br /><br />
+              • Выдаёт сплошной текст без бланка PDF, без казахской версии и без точного адреса госоргана вашего района Алматы.
+            </div>
+          </div>
+          <div class="card-blue">
+            <div class="card-title" style="color: #1d4ed8;">Adil · ORTAQ Право</div>
+            <div class="card-text" style="margin-top: 10px;">
+              • Строго актуальные кодексы РК (ГК, ТК, КоАП, ЗоЗПП).<br /><br />
+              • Готовый двуязычный бланк (RU / KZ), PDF-печать, текст в WhatsApp и точный орган района Алматы для e-Otinish за 60 секунд.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>Adil · ORTAQ Право</span>
+        <span>Слайд 3 / 8</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: HOW IT WORKS -->
+    <section class="slide slide-soft">
+      <div class="topbar">
+        <span>03 · МЕХАНИКА РАБОТЫ</span>
+        <span>От проблемы до готового документа за 3 шага</span>
+      </div>
+
+      <div>
+        <h2>3 простых шага — без юридических терминов</h2>
+        <div class="grid-3" style="margin-top: 28px;">
+          <div class="card">
+            <div class="num">01</div>
+            <div class="card-title">Выбор ситуации</div>
+            <div class="card-text">Студент нажимает на понятную жизненную карточку: депозит, зарплата, возврат товара или обман риелтора.</div>
+          </div>
+          <div class="card">
+            <div class="num">02</div>
+            <div class="card-title">Описание своими словами</div>
+            <div class="card-text">Указывает сумму в ₸, один из 8 районов Алматы, имя обидчика и коротко пишет, что произошло.</div>
+          </div>
+          <div class="card">
+            <div class="num">03</div>
+            <div class="card-title">Боевой пакет за 5 сек</div>
+            <div class="card-text">Скачивает PDF «Досудебная претензия» (RU/KZ), копирует сообщение в WhatsApp и получает готовый текст для e-Otinish.</div>
+          </div>
+        </div>
+
+        <div class="card-blue" style="margin-top: 24px; display: flex; justify-content: space-between; align-items: center;">
+          <div>
+            <div class="card-title" style="margin-bottom: 4px;">Принцип 72 часов (Досудебное урегулирование)</div>
+            <div class="card-text">Большинство арендодателей и недобросовестных работодателей возвращают деньги добровольно, увидев официальную претензию со ссылками на УГД и Инспекцию труда.</div>
+          </div>
+          <div class="mono" style="white-space: nowrap;">72 ЧАСА НА ВОЗВРАТ</div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>Adil · ORTAQ Право</span>
+        <span>Слайд 4 / 8</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: LEGAL ENGINE -->
+    <section class="slide">
+      <div class="topbar">
+        <span>04 · ПРАВОВАЯ БАЗА РК И МАРШРУТИЗАЦИЯ</span>
+        <span>Точные нормы законодательства и все 8 районов Алматы</span>
+      </div>
+
+      <div>
+        <h2>Юридический движок и точный адрес в e-Otinish</h2>
+        <table style="margin-top: 20px;">
+          <thead>
+            <tr>
+              <th>Ситуация студента</th>
+              <th>Нормы законодательства РК</th>
+              <th>Госорган в e-Otinish</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Невозврат депозита</strong></td>
+              <td>ст. 540–546, ст. 953 ГК РК; ст. 463 КоАП РК</td>
+              <td>УГД выбранного района г. Алматы (проверка налогов)</td>
+            </tr>
+            <tr>
+              <td><strong>Невыплата за подработку</strong></td>
+              <td>ст. 33, ст. 113 ТК РК; ст. 86 КоАП РК (до 150 МРП)</td>
+              <td>Управление инспекции труда г. Алматы</td>
+            </tr>
+            <tr>
+              <td><strong>Отказ в возврате товара</strong></td>
+              <td>ст. 14, ст. 30 Закона «О защите прав потребителей»</td>
+              <td>Департамент торговли и защиты прав потребителей</td>
+            </tr>
+            <tr>
+              <td><strong>Чёрные риелторы</strong></td>
+              <td>ст. 953 ГК РК; ст. 24 ЗоЗПП; ст. 190 УК РК</td>
+              <td>Управление полиции выбранного района ДП г. Алматы</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="footer">
+        <span>Adil · ORTAQ Право</span>
+        <span>Слайд 5 / 8</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: TECH & LIVE DEMO -->
+    <section class="slide slide-soft">
+      <div class="topbar">
+        <span>05 · ТЕХНОЛОГИЧЕСКАЯ РЕАЛИЗАЦИЯ</span>
+        <span>Работающий продукт (Live MVP)</span>
+      </div>
+
+      <div>
+        <h2>Готовый веб-продукт: протестируйте прямо сейчас</h2>
+        <div class="grid-2" style="margin-top: 24px;">
+          <div class="card">
+            <div class="card-title">Стек и архитектура</div>
+            <div class="card-text" style="margin-top: 10px; line-height: 1.7;">
+              • <strong>Frontend:</strong> React 18 + TypeScript + Vite<br />
+              • <strong>Двуязычность:</strong> мгновенная генерация документа на русском и казахском языках (RU / KZ)<br />
+              • <strong>Экспорт:</strong> чистая печать формата А4 в PDF + форматированный шаблон для WhatsApp<br />
+              • <strong>Деплой:</strong> Vercel Edge Network (HTTPS, нулевая задержка)
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-title">Публичные ссылки проекта</div>
+            <div class="card-text" style="margin-top: 12px; line-height: 1.9;">
+              <div><strong>Живой сайт:</strong></div>
+              <div class="mono" style="display: inline-block; margin-bottom: 12px;">https://ortaq-adil.vercel.app</div>
+              <div><strong>Исходный код (GitHub):</strong></div>
+              <div class="mono" style="display: inline-block;">https://github.com/Askerka00/ortaq-adil</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>Adil · ORTAQ Право</span>
+        <span>Слайд 6 / 8</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: PILOT IN AUES -->
+    <section class="slide">
+      <div class="topbar">
+        <span>06 · ПИЛОТНОЕ ВНЕДРЕНИЕ</span>
+        <span>Готовность к запуску в АУЭС и вузах Алматы</span>
+      </div>
+
+      <div>
+        <h2>Запуск пилота в АУЭС за 1 день и 0 ₸ затрат</h2>
+        <div class="grid-3" style="margin-top: 26px;">
+          <div class="card-tinted">
+            <div class="card-title">1. Интеграция в каналы вуза</div>
+            <div class="card-text">Размещение ссылки на сервис в разделе «Студентам» на сайте университета, в Telegram-боте и чатах старост.</div>
+          </div>
+          <div class="card-tinted">
+            <div class="card-title">2. Юридическая клиника и ДП</div>
+            <div class="card-text">Студенты приходят с уже структурированным пакетом документов, что экономит до 80% времени наставников.</div>
+          </div>
+          <div class="card-tinted">
+            <div class="card-title">3. Эффект «Заң мен тәртіп»</div>
+            <div class="card-text">Снижение бытовых конфликтов, уличных разборок и рост реальной правовой грамотности молодёжи.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>Adil · ORTAQ Право</span>
+        <span>Слайд 7 / 8</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 8: CLOSING -->
+    <section class="slide slide-dark">
+      <div class="topbar">
+        <span>ADIL · ORTAQ ПРАВО</span>
+        <span>ФИНАЛ · DALA EDGE 2026</span>
+      </div>
+
+      <div>
+        <h1 style="font-size: 50px; margin-bottom: 20px;">
+          Закон работает тогда,<br />когда им легко пользоваться.
+        </h1>
+        <p class="lead">
+          Adil даёт каждому студенту Алматы инструмент защитить свои деньги законно, культурно и за 60 секунд.
+        </p>
+        <div style="margin-top: 32px; display: flex; gap: 16px;">
+          <span class="pill" style="font-size: 15px; padding: 10px 18px;">https://ortaq-adil.vercel.app</span>
+          <span class="pill" style="font-size: 15px; padding: 10px 18px;">github.com/Askerka00/ortaq-adil</span>
+        </div>
+      </div>
+
+      <div class="footer" style="border-color: rgba(255,255,255,0.12); color: #94a3b8;">
+        <span>Аубакиров Аскер Серикович · МИТУ, 2 курс «Программная инженерия»</span>
+        <span>Спасибо за внимание!</span>
+      </div>
+    </section>
+  </body>
+</html>
